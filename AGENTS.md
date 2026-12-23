@@ -251,6 +251,7 @@ Long-form reference material lives in `docs/` to keep this file concise. Consult
 - **[`docs/schedule-visibility-and-public-feed-contract.md`](docs/schedule-visibility-and-public-feed-contract.md)** - the schedule visibility enum and the unauthenticated public activity feed wire contract.
 - **[`docs/credential-contract.md`](docs/credential-contract.md)** - the conditional credential write (`Credential.fingerprint`, `expectedFingerprint` on `updateUserCredential`, the 409 and the refresh-token flow) and managed credentials (`ManagedCredentialType`): refused on save, update, delete and transfer, listed without their secret.
 - **[`docs/linkedin-connection-contract.md`](docs/linkedin-connection-contract.md)** - the LinkedIn connection: kind `linkedin` sub-type `oauth`, its `LinkedInCredential` and readable metadata, start, callback and disconnect, why it never touches the browser-session LinkedIn connection, and what each consumer must enforce.
+- **[`docs/hosted-runner-contract.md`](docs/hosted-runner-contract.md)** - the hosted runner: schedule `placement` and `fallbackWaitMinutes`, the reserved `runner` connection kind and its consent operations, the internal `takeRunnerRuns` and run token claims, the organization `hostedRuns` switch and the four hosted features.
 - **[`docs/blowhorn-desktop-contract.md`](docs/blowhorn-desktop-contract.md)** - the Blowhorn desktop shell, activity and revision reads: the embedded constructs, the secret-free account and member shapes, the key per part and `withheld`, cursor paging and the revision token.
 
 ## Questions?
